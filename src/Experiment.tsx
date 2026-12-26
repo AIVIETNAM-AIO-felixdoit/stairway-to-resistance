@@ -39,7 +39,7 @@ export function Experiment({ current }: { current: number[] }) {
     <section aria-labelledby="exp" className="mt-14 border-t border-rule pt-8">
       <h2 id="exp" className="text-2xl sm:text-3xl">One run is luck. Try twenty.</h2>
       <p className="mt-3 max-w-[68ch] leading-relaxed text-soft">
-        Every plate below ends at the same peak dose. Only the steps on the way differ. Each dot is one independent run, placed at the moment bacteria first colonised the peak, with {HORIZON.toLocaleString('en-US')} steps allowed. Change the bands above to add your own design.
+        These four plates share the same peak dose. Only the steps on the way differ. Each dot is one independent run, placed at the moment bacteria first colonised the peak, with {HORIZON.toLocaleString('en-US')} steps allowed. Change the bands above to add your own design as a fifth row, judged against its own peak.
       </p>
       <button className="btn solid mt-4" onClick={run} disabled={running}>{running ? 'Running' : `Run ${N} replicates of each plate`}</button>
       {rows.length > 0 && (

@@ -13,7 +13,7 @@ export function Notes() {
           <p>Large jumps are allowed. They are only rare. Nothing in the code forbids crossing straight to 3,000 times the MIC, and a few runs do.</p>
         </div>
         <div className="max-w-[62ch] space-y-3">
-          <p>Mutation rate, jump size and growth costs are illustrative values, not measurements, so steps do not convert to days. The drug does not diffuse or decay, nutrients are not tracked, and there is no gene transfer between cells.</p>
+          <p>Mutation rate, jump size and growth costs are illustrative values, not measurements, and the MIC is capped at 20,000 times the starting value. That means steps do not convert to days. The drug does not diffuse or decay, nutrients are not tracked, and there is no gene transfer between cells.</p>
           <p>This is a teaching model of evolution in space. It cannot tell anyone how to take or prescribe antibiotics.</p>
           <h3 className="pt-1 font-bold">Sources</h3>
           <ul className="space-y-2">

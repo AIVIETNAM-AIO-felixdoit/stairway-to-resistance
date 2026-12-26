@@ -16,6 +16,8 @@ export const PARAMS = {
   compensatory: 0.3,
   /** largest growth cost per tenfold gain in MIC */
   maxCost: 0.35,
+  /** ceiling on MIC: 20,000x is the highest dose used on the original plates (ciprofloxacin) */
+  maxMic: 20000,
   /** steepness of the dose response */
   hill: 1.5,
   /** ratio of maximal kill rate to maximal growth rate (negative) */
@@ -180,7 +182,7 @@ export class Plate {
       } else {
         kind = 'resistance'
         const gain = -Math.log(1 - rand()) * PARAMS.meanLogGain
-        mic *= 10 ** gain
+        mic = Math.min(PARAMS.maxMic, mic * 10 ** gain)
         growth = Math.max(0.25, growth * (1 - Math.min(0.6, rand() * PARAMS.maxCost * gain)))
       }
     }

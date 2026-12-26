@@ -28,7 +28,7 @@ function frame() {
     } else {
       c = palette[g]
       // the growing edge is brightest, the settled lawn behind it dims
-      k = 0.62 + 0.38 * Math.exp(-(step - birth[i]) / 45)
+      k = 0.8 + 0.2 * Math.exp(-(step - birth[i]) / 45)
     }
     const o = i * 4
     px[o] = c[0] * k
