@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --color-bench: #e6ecee;
+  --color-sheet: #f6f9fa;
+  --color-ink: #11181c;
+  --color-soft: #45535b;
+  --color-rule: #bccace;
+  --color-drug: #2c3ea8;
+}
+html { background: var(--color-bench); color: var(--color-ink); }
+body { font-variant-numeric: tabular-nums; }
+h1, h2 { font-stretch: 118%; font-weight: 750; letter-spacing: -0.02em; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--color-drug); outline-offset: 2px; }
+button, select, input { touch-action: manipulation; }
+button:not(:disabled) { cursor: pointer; }
+.btn { border: 1px solid var(--color-ink); border-radius: 4px; padding: .5rem .85rem; font-weight: 600; font-size: .9rem; background: var(--color-sheet); transition: background-color .15s; }
+.btn:hover:not(:disabled) { background: #d3dee1; }
+.btn[aria-pressed='true'], .btn.solid { background: var(--color-ink); color: #fff; }
+.btn.solid:hover:not(:disabled) { background: var(--color-drug); }
+.btn:disabled { border-color: #6b7a81; color: #56646b; background: var(--color-bench); }
+.btn.solid:disabled { background: #45535b; color: #fff; }
