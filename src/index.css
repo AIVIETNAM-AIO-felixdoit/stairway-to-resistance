@@ -16,7 +16,7 @@ h1, h2 { font-stretch: 118%; font-weight: 750; letter-spacing: -0.02em; text-wra
 button, select, input { touch-action: manipulation; }
 button:not(:disabled) { cursor: pointer; }
 .btn { border: 1px solid var(--color-ink); border-radius: 4px; padding: .5rem .85rem; font-weight: 600; font-size: .9rem; background: var(--color-sheet); transition: background-color .15s; }
-.btn:hover:not(:disabled) { background: #d3dee1; }
+.btn:hover:not(:disabled, .solid, [aria-pressed='true']) { background: #d3dee1; }
 .btn[aria-pressed='true'], .btn.solid { background: var(--color-ink); color: #fff; }
 .btn.solid:hover:not(:disabled) { background: var(--color-drug); }
 .btn:disabled { border-color: #6b7a81; color: #56646b; background: var(--color-bench); }
