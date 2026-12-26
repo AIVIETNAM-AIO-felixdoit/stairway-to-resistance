@@ -5,11 +5,13 @@
 **Paint antibiotic onto a giant agar plate and watch bacteria evolve their way across it, or fail to.**
 
 [![Live demo](https://img.shields.io/badge/live_demo-open-2c3ea8)](https://stairway-to-resistance.vercel.app)
+[![Demo video](https://img.shields.io/badge/demo_video-YouTube-ff0000?logo=youtube)](https://youtu.be/6gVPWPd_VWo)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)](src/engine.ts)
 [![React](https://img.shields.io/badge/React-20232a?logo=react)](src/App.tsx)
 [![License: MIT](https://img.shields.io/badge/license-MIT-45535b)](LICENSE)
 
 - **[Live demo](https://stairway-to-resistance.vercel.app)**: runs in the browser, no account
+- **[Demo video](https://youtu.be/6gVPWPd_VWo)** (1 min 13 s)
 - **[The model](src/engine.ts)**: one TypeScript file with no dependencies
 - Built from scratch for **BioDiscovery 2026** on Devpost
 
